@@ -1,0 +1,19 @@
+# Archivos compilados de Java
+*.class
+
+# Carpetas de builds comunes de IDEs
+/bin/
+/out/
+/target/
+
+# Archivos de configuracion de IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
